@@ -1,0 +1,18 @@
+/* Reset and basic styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+  font-family: 'Inter', sans-serif;
+  background: #FAF9F6;
+  color: #2F3E46;
+}
+
+button {
+  cursor: pointer;
+  font-family: inherit;
+}
